@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 5 - CSS Layout</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="overlay">
+            <h1>åpip.dev</h1>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Materi</a></li>
+            <li><a href="#">Tugas</a></li>
+            <li><a href="#">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <aside class="card left">
+            <p><strong>Flexbox</strong></p>
+            <p>Konsep: Satu dimensi → ngatur barisan elemen horizontal / vertical.</p>
+            <p>Cocok untuk:</p>
+            <ul>
+                <li>Navbar</li>
+                <li>Tombol berjajar</li>
+                <li>Kartu (card)</li>
+            </ul>
+            <p>Prinsip: Susunan kecil yang fleksibel.</p>
+        </aside>
+
+        <section class="card main">
+            <p><strong>Main Content</strong></p>
+
+            <p>CSS menyediakan dua teknik modern untuk mengatur layout halaman:</p>
+            <ul>
+                <li>Flexbox → fokus pada baris atau kolom.</li>
+                <li>Grid → bisa mengatur baris dan kolom sekaligus.</li>
+            </ul>
+            <p>Dengan menguasai keduanya, kita bisa bikin web yang rapi, clean, responsif, dan elegan.
+            </p>
+
+            <!-- Image -->
+            <img src="https://cdn.matthewjamestaylor.com/titles/holy-grail-3-column-responsive-layout-diagram.png">
+
+            <!-- Caption -->
+            <p class="caption">Ilustrasi Responsive Layout (CSS Grid & Flexbox Versions)</p>
+
+            <!-- Button -->
+            <a href="#" class="btn">Pelajari Lebih Lanjut</a>
+        </section>
+
+        <aside class="card right">
+            <p><strong>Grid</strong></p>
+            <p>Konsep: Dua dimensi → ngatur baris & kolom sekaligus.</p>
+            <p>Cocok untuk:</p>
+            <ul>
+                <li>Layout halaman penuh</li>
+                <li>Dashboard</li>
+            </ul>
+            <p>Prinsip: Letakkan elemen di koordinat baris–kolom, atur proporsinya.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2025 - Afif Ramadhan</p>
+    </footer>
+</body>
+
+</html>
